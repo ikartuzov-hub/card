@@ -3,6 +3,11 @@
   "_updated": "2026-10-10",
 
   "links": {
+    "avatar_chat": {
+      "url": "https://seedwave.pt/avatar/chat/",
+      "aliases": [],
+      "note": "чат Аватара — главная кнопка визитки (с 07.12.2026)"
+    },
     "card": {
       "url": "https://i.seedwave.pt/",
       "aliases": ["https://ikartuzov-hub.github.io/card/"],
