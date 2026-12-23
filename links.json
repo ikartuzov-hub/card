@@ -1,6 +1,6 @@
 {
   "_note": "ЕДИНЫЙ ИСТОЧНИК ПРАВДЫ по ссылкам визитки. Правится ТОЛЬКО здесь, затем запускается python3 tools/sync-links.py — он разносит значения по всем HTML и по igor-kartuzov.vcf. При смене адреса: старое значение перенести в aliases, новое записать в url. Никогда не править ссылки руками в страницах.",
-  "_updated": "2026-10-10",
+  "_updated": "2026-12-23",
 
   "links": {
     "avatar_chat": {
@@ -94,7 +94,7 @@
       "note": "LinkedIn"
     },
     "whatsapp": {
-      "url": "https://wa.me/351912916273",
+      "url": "https://wa.me/351923106494",
       "aliases": [],
       "note": "WhatsApp"
     },
@@ -106,7 +106,7 @@
   },
 
   "contacts": {
-    "phone": "+351912916273",
+    "phone": "+351923106494",
 
     "email_vitrina": "igor@seedwave.pt",
     "email_vsegda": "i.kartuzov@gmail.com",
