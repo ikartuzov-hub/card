@@ -1,7 +1,6 @@
 {
   "_note": "ЕДИНЫЙ ИСТОЧНИК ПРАВДЫ по ссылкам визитки. Правится ТОЛЬКО здесь, затем запускается python3 tools/sync-links.py — он разносит значения по всем HTML и по igor-kartuzov.vcf. При смене адреса: старое значение перенести в aliases, новое записать в url. Никогда не править ссылки руками в страницах.",
-  "_updated": "2026-12-23",
-
+  "_updated": "2026-12-27",
   "links": {
     "avatar_chat": {
       "url": "https://seedwave.pt/avatar/chat/",
@@ -10,35 +9,46 @@
     },
     "card": {
       "url": "https://i.seedwave.pt/",
-      "aliases": ["https://ikartuzov-hub.github.io/card/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/card/"
+      ],
       "note": "корень визитки"
     },
     "card_apoios": {
       "url": "https://i.seedwave.pt/apoios/",
-      "aliases": ["https://ikartuzov-hub.github.io/card/apoios/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/card/apoios/"
+      ],
       "note": "визитка · субсидии"
     },
     "card_biz": {
       "url": "https://i.seedwave.pt/biz/",
-      "aliases": ["https://ikartuzov-hub.github.io/card/biz/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/card/biz/"
+      ],
       "note": "визитка · бизнес"
     },
     "card_build": {
       "url": "https://i.seedwave.pt/build/",
-      "aliases": ["https://ikartuzov-hub.github.io/card/build/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/card/build/"
+      ],
       "note": "визитка · стройка"
     },
     "card_coop": {
       "url": "https://i.seedwave.pt/coop/",
-      "aliases": ["https://ikartuzov-hub.github.io/card/coop/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/card/coop/"
+      ],
       "note": "визитка · кооператив"
     },
     "card_install": {
       "url": "https://i.seedwave.pt/install/",
-      "aliases": ["https://ikartuzov-hub.github.io/card/install/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/card/install/"
+      ],
       "note": "визитка · установка на телефон"
     },
-
     "hub": {
       "url": "https://seedwave.pt/hub/",
       "aliases": [
@@ -49,17 +59,24 @@
     },
     "nam": {
       "url": "https://nam.seedwave.pt/",
-      "aliases": ["https://ikartuzov-hub.github.io/nam/", "https://nam.seedwave.dev/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/nam/",
+        "https://nam.seedwave.dev/"
+      ],
       "note": "чекер субсидий Мадейры"
     },
     "painel": {
       "url": "https://painel.seedwave.pt/",
-      "aliases": ["https://ikartuzov-hub.github.io/painel/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/painel/"
+      ],
       "note": "Painel de Apoios — табло открытых программ"
     },
     "apoios_igor": {
       "url": "https://apoios.seedwave.pt/igor/",
-      "aliases": ["https://apoios.seedwave.dev/igor/"],
+      "aliases": [
+        "https://apoios.seedwave.dev/igor/"
+      ],
       "note": "профиль: кто я в субсидиях"
     },
     "hub_dubai": {
@@ -69,25 +86,34 @@
     },
     "dubai": {
       "url": "https://d.seedwave.pt/",
-      "aliases": ["https://ikartuzov-hub.github.io/dubai-madeira/", "https://d.seedwave.dev/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/dubai-madeira/",
+        "https://d.seedwave.dev/"
+      ],
       "note": "Dubai Madeira"
     },
     "forge": {
       "url": "https://f.seedwave.pt/",
-      "aliases": ["https://ikartuzov-hub.github.io/forge/", "https://f.seedwave.dev/"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/forge/",
+        "https://f.seedwave.dev/"
+      ],
       "note": "Forge"
     },
     "treino_intro": {
       "url": "https://t.seedwave.pt/intro.html",
-      "aliases": ["https://ikartuzov-hub.github.io/treino/intro.html"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/treino/intro.html"
+      ],
       "note": "Treino"
     },
     "birdie_intro": {
       "url": "https://b.seedwave.pt/intro.html",
-      "aliases": ["https://ikartuzov-hub.github.io/birdie/intro.html"],
+      "aliases": [
+        "https://ikartuzov-hub.github.io/birdie/intro.html"
+      ],
       "note": "Birdie"
     },
-
     "linkedin": {
       "url": "https://www.linkedin.com/in/igor-kartuzov/",
       "aliases": [],
@@ -99,33 +125,15 @@
       "note": "WhatsApp"
     },
     "telegram": {
-      "url": "https://t.me/igor_kartuzov",
+      "url": "https://t.me/SeedWaveMadeira",
       "aliases": [],
-      "note": "Telegram"
+      "note": "Telegram рабочий, отвечает Аватар"
     }
   },
-
   "contacts": {
     "phone": "+351923106494",
-
-    "email_vitrina": "igor@seedwave.pt",
-    "email_vsegda": "i.kartuzov@gmail.com",
-
-    "_reshenie": "Канонического адреса ОДНОГО нет — у адресов разные роли. igor@seedwave.pt: витрина, переписка с португальскими госучреждениями по субсидиям, зависит от домена и Cloudflare Email Routing. i.kartuzov@gmail.com: полный рабочий адрес, был/есть/будет всегда, от домена не зависит.",
-
-    "_pravilo": "В vCard кладём ОБА адреса всегда — первый помечен PREF, он и подставляется в контакт по умолчанию. Порядок зависит от аудитории страницы. Так витрина работает там, где важна, а вечный адрес страхует контакт, если что-то случится с доменом.",
-
-    "pref_po_stranicam": {
-      "index": "igor@seedwave.pt",
-      "apoios": "igor@seedwave.pt",
-      "igor-kartuzov.vcf": "igor@seedwave.pt",
-      "biz": "i.kartuzov@gmail.com",
-      "build": "i.kartuzov@gmail.com",
-      "coop": "i.kartuzov@gmail.com"
-    },
-
-    "_mailto": "Видимая кнопка «Email» на странице: на index и apoios ведёт на igor@seedwave.pt, на biz/build/coop — на i.kartuzov@gmail.com.",
-
-    "_vnimanie": "sync-links.py адреса НЕ переписывает — только ссылки. Почта правится руками по таблице выше, и при аудите сверяется с ней."
+    "_vnimanie": "sync-links.py адреса НЕ переписывает — только ссылки. Почта правится руками по таблице выше, и при аудите сверяется с ней.",
+    "email": "avatar@seedwave.pt",
+    "_reshenie": "27.12.2026, решение Игоря: на всех страницах контакты только рабочие, через Аватара — +351923106494, @SeedWaveMadeira, avatar@seedwave.pt. Личные номер, почта и Telegram на витрины и в vCard не ставим."
   }
 }
