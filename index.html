@@ -250,7 +250,7 @@ footer a:hover{color:var(--accent)}
     <div class="poster-text">
       <p class="eyebrow">SeedWave · AI-first digital studio</p>
       <h1>Igor Kartuzov</h1>
-      <p class="role" data-i18n="role">ИИ-проекты и недвижимость на Мадейре. Мой Аватар знает о них всё — спроси его.</p>
+      <p class="role" data-i18n="role">Строю вместе с ИИ: гиды, сервисы, свой Аватар. Пишу и строю будущее, в котором ИИ ускоряет мысль человека.</p>
     </div>
   </section>
   <a class="av" data-eco="https://seedwave.pt/avatar/chat/" href="https://seedwave.pt/avatar/chat/">
@@ -322,35 +322,35 @@ const root=document.documentElement;
 /* ---------- i18n (Слой 2: локали интерфейса) ---------- */
 const LANGS=["pt","en","ru","es","de"];
 const LOCALES={
-  ru:{role:"ИИ-проекты и недвижимость на Мадейре. Мой Аватар знает о них всё — спроси его.",
+  ru:{role:"Строю вместе с ИИ: гиды, сервисы, свой Аватар. Пишу и строю будущее, в котором ИИ ускоряет мысль человека.",
       save:"Сохранить контакт", share:"Переслать", copied:"Ссылка скопирована ✓", qr_label:"Или наведите камеру — карточка откроется сама", share_text:"Игорь Картузов — поговори с моим Аватаром: он расскажет о проектах и найдёт, где нам по пути.", hint:"Добавит карточку со всеми ссылками сразу — iPhone и Android",
       g_contact:"Связаться", g_projects:"Актуальные направления", r_call:"Телефон · только сообщения", r_email:"Почта",
       nam_k:"Чекер субсидий", nam_d:"6 вопросов · 2 минуты",
       pn_k:"Табло субсидий", pn_d:"открыто сейчас · сроки",
       igor_k:"Кто я и как работаю", igor_d:"35 лет веду свои бизнесы",
       dm_d:"инвест-кооператив · жильё", av_k:"Поговори с моим Аватаром", av_d:"Расскажет о моих проектах и найдёт, где нам по пути", av_m:"5 языков · отвечает сразу · без регистрации"},
-  en:{role:"AI projects and real estate in Madeira. My Avatar knows all about them — just ask.",
+  en:{role:"Building together with AI: guides, services, my own Avatar. Writing and building a future where AI speeds up human thought.",
       save:"Save contact", share:"Forward", copied:"Link copied ✓", qr_label:"Or point your camera — the card opens itself", share_text:"Igor Kartuzov — talk to my Avatar: it tells you about my projects and finds where our paths cross.", hint:"Adds the full card with every link — iPhone and Android",
       g_contact:"Contact", g_projects:"Current focus", r_call:"Phone · messages only", r_email:"Email",
       nam_k:"Grant checker", nam_d:"6 questions · 2 minutes",
       pn_k:"Grants board", pn_d:"open now · deadlines",
       igor_k:"Who I am and how I work", igor_d:"35 years as an operator",
       dm_d:"investment co-op · housing", av_k:"Talk to my Avatar", av_d:"It tells you about my projects and finds where our paths cross", av_m:"5 languages · answers instantly · no sign-up"},
-  pt:{role:"Projetos de IA e imobiliário na Madeira. O meu Avatar sabe tudo sobre eles — pergunte-lhe.",
+  pt:{role:"Construo em conjunto com a IA: guias, serviços, o meu Avatar. Escrevo e construo um futuro em que a IA acelera o pensamento humano.",
       save:"Guardar contacto", share:"Enviar", copied:"Ligação copiada ✓", qr_label:"Ou aponte a câmara — o cartão abre-se sozinho", share_text:"Igor Kartuzov — fale com o meu Avatar: conta os meus projetos e descobre onde os nossos caminhos se cruzam.", hint:"Adiciona o cartão completo com todos os links — iPhone e Android",
       g_contact:"Contactar", g_projects:"Em foco agora", r_call:"Telefone · só mensagens", r_email:"Email",
       nam_k:"Verificador de apoios", nam_d:"6 perguntas · 2 minutos",
       pn_k:"Painel de Apoios", pn_d:"abertos agora · prazos",
       igor_k:"Quem sou e como trabalho", igor_d:"35 anos de operador",
       dm_d:"cooperativa · habitação", av_k:"Fale com o meu Avatar", av_d:"Conta-lhe os meus projetos e descobre onde os nossos caminhos se cruzam", av_m:"5 idiomas · responde já · sem registo"},
-  es:{role:"Proyectos de IA e inmobiliaria en Madeira. Mi Avatar lo sabe todo sobre ellos — pregúntale.",
+  es:{role:"Construyo junto con la IA: guías, servicios, mi propio Avatar. Escribo y construyo un futuro en el que la IA acelera el pensamiento humano.",
       save:"Guardar contacto", share:"Enviar", copied:"Enlace copiado ✓", qr_label:"O apunta la cámara — la tarjeta se abre sola", share_text:"Igor Kartuzov — habla con mi Avatar: te cuenta mis proyectos y encuentra dónde coincidimos.", hint:"Añade la tarjeta completa con todos los enlaces — iPhone y Android",
       g_contact:"Contacto", g_projects:"En foco ahora", r_call:"Teléfono · solo mensajes", r_email:"Correo",
       nam_k:"Verificador de ayudas", nam_d:"6 preguntas · 2 minutos",
       pn_k:"Panel de ayudas", pn_d:"abiertas ahora · plazos",
       igor_k:"Quién soy y cómo trabajo", igor_d:"35 años como operador",
       dm_d:"cooperativa · vivienda", av_k:"Habla con mi Avatar", av_d:"Te cuenta mis proyectos y encuentra dónde coinciden nuestros caminos", av_m:"5 idiomas · responde al momento · sin registro"},
-  de:{role:"KI-Projekte und Immobilien auf Madeira. Mein Avatar weiß alles darüber — frag ihn.",
+  de:{role:"Ich baue gemeinsam mit KI: Ratgeber, Dienste, meinen eigenen Avatar. Ich schreibe und baue eine Zukunft, in der KI das menschliche Denken beschleunigt.",
       save:"Kontakt speichern", share:"Weiterleiten", copied:"Link kopiert ✓", qr_label:"Oder Kamera draufhalten — die Karte öffnet sich", share_text:"Igor Kartuzov — sprich mit meinem Avatar: er erzählt von meinen Projekten und findet Berührungspunkte.", hint:"Fügt die ganze Karte mit allen Links hinzu — iPhone und Android",
       g_contact:"Kontakt", g_projects:"Aktueller Fokus", r_call:"Telefon · nur Nachrichten", r_email:"E-Mail",
       nam_k:"Förder-Check", nam_d:"6 Fragen · 2 Minuten",
