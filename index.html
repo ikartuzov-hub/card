@@ -254,7 +254,7 @@ footer a:hover{color:var(--accent)}
     <div class="poster-text">
       <p class="eyebrow">SeedWave.pt · AI-first digital studio</p>
       <h1>Igor Kartuzov</h1>
-      <p class="role" data-i18n="role">Строю вместе с ИИ: гиды, сервисы, свой Аватар. Пишу и строю будущее, в котором ИИ ускоряет мысль человека.</p>
+      <p class="role" data-i18n="role">Долголетие мозга. Мысль напрямую к ИИ, без операций. Начинаем на Мадейре.</p>
     </div>
   </section>
   <!-- 30.12.2026 (решение Игоря): вместо «Поговори с моим Аватаром» — три входа по делу, каждый сразу в свой Зал -->
@@ -266,12 +266,12 @@ footer a:hover{color:var(--accent)}
   </a>
   <a class="av" data-room="lis" href="https://seedwave.pt/avatar/pt/?room=lis&amp;utm_source=card">
     <span class="av-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/></svg></span>
-    <span class="av-t"><span class="av-k" data-i18n="lis_k">ИИ-секретарь</span><span class="av-d" data-i18n="lis_d">Почта, сообщения и календарь под контролем</span></span>
+    <span class="av-t"><span class="av-k" data-i18n="lis_k">ИИ-секретарь</span><span class="av-d" data-i18n="lis_d">Почта, мессенджеры, соцсети, календарь: всё под контролем</span></span>
     <span class="av-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
   </a>
   <a class="av" data-room="hub" href="https://seedwave.pt/avatar/pt/?room=hub&amp;utm_source=card">
     <span class="av-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.6 10.8c-.6.5-.9 1.100-.9 1.700H9.300c0-.6-.3-1.200-.9-1.700A6 6 0 0 1 12 3z"/></svg></span>
-    <span class="av-t"><span class="av-k" data-i18n="hub_k">Проекты и идеи</span><span class="av-d" data-i18n="hub_d">Найти своё или предложить своё</span></span>
+    <span class="av-t"><span class="av-k" data-i18n="hub_k">Проекты и идеи</span><span class="av-d" data-i18n="hub_d">Найди или предложи своё</span></span>
     <span class="av-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
   </a>
   </div>
@@ -339,41 +339,41 @@ const root=document.documentElement;
 /* ---------- i18n (Слой 2: локали интерфейса) ---------- */
 const LANGS=["pt","en","ru","es","de"];
 const LOCALES={
-  ru:{role:"Строю вместе с ИИ: гиды, сервисы, свой Аватар. Пишу и строю будущее, в котором ИИ ускоряет мысль человека.",
+  ru:{role:"Долголетие мозга. Мысль напрямую к ИИ, без операций. Начинаем на Мадейре.",
       save:"Сохранить контакт", share:"Переслать", copied:"Ссылка скопирована ✓", qr_label:"Или наведите камеру — карточка откроется сама", share_text:"Игорь Картузов · SeedWave.pt: субсидии малому бизнесу на Мадейре, ИИ-секретарь, проекты острова.", hint:"Добавит карточку со всеми ссылками сразу — iPhone и Android",
       g_contact:"Связаться", g_projects:"Актуальные направления", r_call:"Телефон · только сообщения", r_email:"Почта",
       nam_k:"Чекер субсидий", nam_d:"6 вопросов · 2 минуты",
       pn_k:"Табло субсидий", pn_d:"открыто сейчас · сроки",
       igor_k:"Кто я и как работаю", igor_d:"35 лет веду свои бизнесы",
-      dm_d:"инвест-кооператив · жильё", apo_k:"Субсидии малому бизнесу", apo_d:"Что открыто на Мадейре и что подойдёт вам", lis_k:"ИИ-секретарь", lis_d:"Почта, сообщения и календарь под контролем", hub_k:"Проекты и идеи", hub_d:"Найти своё или предложить своё", av_m:"Отвечает ИИ · 5 языков · без регистрации"},
-  en:{role:"Building together with AI: guides, services, my own Avatar. Writing and building a future where AI speeds up human thought.",
+      dm_d:"инвест-кооператив · жильё", apo_k:"Субсидии малому бизнесу", apo_d:"Что открыто на Мадейре и что подойдёт вам", lis_k:"ИИ-секретарь", lis_d:"Почта, мессенджеры, соцсети, календарь: всё под контролем", hub_k:"Проекты и идеи", hub_d:"Найди или предложи своё", av_m:"Отвечает ИИ · 5 языков · без регистрации"},
+  en:{role:"Brain longevity. Thought straight to AI, no surgery. We start in Madeira.",
       save:"Save contact", share:"Forward", copied:"Link copied ✓", qr_label:"Or point your camera — the card opens itself", share_text:"Igor Kartuzov · SeedWave.pt: grants for small business in Madeira, an AI secretary, island projects.", hint:"Adds the full card with every link — iPhone and Android",
       g_contact:"Contact", g_projects:"Current focus", r_call:"Phone · messages only", r_email:"Email",
       nam_k:"Grant checker", nam_d:"6 questions · 2 minutes",
       pn_k:"Grants board", pn_d:"open now · deadlines",
       igor_k:"Who I am and how I work", igor_d:"35 years as an operator",
-      dm_d:"investment co-op · housing", apo_k:"Grants for small business", apo_d:"What is open in Madeira and what fits you", lis_k:"AI secretary", lis_d:"Email, messages and calendar under control", hub_k:"Projects and ideas", hub_d:"Find yours or bring your own", av_m:"Answered by AI · 5 languages · no sign-up"},
-  pt:{role:"Construo em conjunto com a IA: guias, serviços, o meu Avatar. Escrevo e construo um futuro em que a IA acelera o pensamento humano.",
+      dm_d:"investment co-op · housing", apo_k:"Grants for small business", apo_d:"What is open in Madeira and what fits you", lis_k:"AI secretary", lis_d:"Email, chats, socials, calendar: all under control", hub_k:"Projects and ideas", hub_d:"Find or suggest your own", av_m:"Answered by AI · 5 languages · no sign-up"},
+  pt:{role:"Longevidade do cérebro. Pensamento direto à IA, sem cirurgia. Começamos na Madeira.",
       save:"Guardar contacto", share:"Enviar", copied:"Ligação copiada ✓", qr_label:"Ou aponte a câmara — o cartão abre-se sozinho", share_text:"Igor Kartuzov · SeedWave.pt: apoios às pequenas empresas na Madeira, secretário de IA, projetos da ilha.", hint:"Adiciona o cartão completo com todos os links — iPhone e Android",
       g_contact:"Contactar", g_projects:"Em foco agora", r_call:"Telefone · só mensagens", r_email:"Email",
       nam_k:"Verificador de apoios", nam_d:"6 perguntas · 2 minutos",
       pn_k:"Painel de Apoios", pn_d:"abertos agora · prazos",
       igor_k:"Quem sou e como trabalho", igor_d:"35 anos de operador",
-      dm_d:"cooperativa · habitação", apo_k:"Apoios às pequenas empresas", apo_d:"O que está aberto na Madeira e o que lhe serve", lis_k:"Secretário de IA", lis_d:"E-mail, mensagens e agenda sob controlo", hub_k:"Projetos e ideias", hub_d:"Encontre o seu ou traga a sua", av_m:"Responde a IA · 5 idiomas · sem registo"},
-  es:{role:"Construyo junto con la IA: guías, servicios, mi propio Avatar. Escribo y construyo un futuro en el que la IA acelera el pensamiento humano.",
+      dm_d:"cooperativa · habitação", apo_k:"Apoios às pequenas empresas", apo_d:"O que está aberto na Madeira e o que lhe serve", lis_k:"Secretário de IA", lis_d:"E-mail, mensagens, redes, agenda: tudo sob controlo", hub_k:"Projetos e ideias", hub_d:"Encontre ou proponha o seu", av_m:"Responde a IA · 5 idiomas · sem registo"},
+  es:{role:"Longevidad del cerebro. Pensamiento directo a la IA, sin cirugía. Empezamos en Madeira.",
       save:"Guardar contacto", share:"Enviar", copied:"Enlace copiado ✓", qr_label:"O apunta la cámara — la tarjeta se abre sola", share_text:"Igor Kartuzov · SeedWave.pt: ayudas a pequeñas empresas en Madeira, secretario de IA, proyectos de la isla.", hint:"Añade la tarjeta completa con todos los enlaces — iPhone y Android",
       g_contact:"Contacto", g_projects:"En foco ahora", r_call:"Teléfono · solo mensajes", r_email:"Correo",
       nam_k:"Verificador de ayudas", nam_d:"6 preguntas · 2 minutos",
       pn_k:"Panel de ayudas", pn_d:"abiertas ahora · plazos",
       igor_k:"Quién soy y cómo trabajo", igor_d:"35 años como operador",
-      dm_d:"cooperativa · vivienda", apo_k:"Ayudas a pequeñas empresas", apo_d:"Qué está abierto en Madeira y qué le encaja", lis_k:"Secretario de IA", lis_d:"Correo, mensajes y agenda bajo control", hub_k:"Proyectos e ideas", hub_d:"Encuentre el suyo o traiga su idea", av_m:"Responde la IA · 5 idiomas · sin registro"},
-  de:{role:"Ich baue gemeinsam mit KI: Ratgeber, Dienste, meinen eigenen Avatar. Ich schreibe und baue eine Zukunft, in der KI das menschliche Denken beschleunigt.",
+      dm_d:"cooperativa · vivienda", apo_k:"Ayudas a pequeñas empresas", apo_d:"Qué está abierto en Madeira y qué le encaja", lis_k:"Secretario de IA", lis_d:"Correo, chats, redes, agenda: todo bajo control", hub_k:"Proyectos e ideas", hub_d:"Encuentre o proponga el suyo", av_m:"Responde la IA · 5 idiomas · sin registro"},
+  de:{role:"Langlebigkeit fürs Gehirn. Gedanken direkt zur KI, ohne Operation. Wir beginnen auf Madeira.",
       save:"Kontakt speichern", share:"Weiterleiten", copied:"Link kopiert ✓", qr_label:"Oder Kamera draufhalten — die Karte öffnet sich", share_text:"Igor Kartuzov · SeedWave.pt: Förderung für kleine Unternehmen auf Madeira, KI-Sekretär, Projekte der Insel.", hint:"Fügt die ganze Karte mit allen Links hinzu — iPhone und Android",
       g_contact:"Kontakt", g_projects:"Aktueller Fokus", r_call:"Telefon · nur Nachrichten", r_email:"E-Mail",
       nam_k:"Förder-Check", nam_d:"6 Fragen · 2 Minuten",
       pn_k:"Fördertafel", pn_d:"jetzt offen · Fristen",
       igor_k:"Wer ich bin und wie ich arbeite", igor_d:"35 Jahre Unternehmer",
-      dm_d:"Genossenschaft · Wohnen", apo_k:"Förderung für kleine Unternehmen", apo_d:"Was auf Madeira offen ist und zu Ihnen passt", lis_k:"KI-Sekretär", lis_d:"E-Mails, Nachrichten und Termine im Griff", hub_k:"Projekte und Ideen", hub_d:"Finden Sie Ihres oder bringen Sie Ihre Idee mit", av_m:"Es antwortet eine KI · 5 Sprachen · ohne Anmeldung"}
+      dm_d:"Genossenschaft · Wohnen", apo_k:"Förderung für kleine Unternehmen", apo_d:"Was auf Madeira offen ist und zu Ihnen passt", lis_k:"KI-Sekretär", lis_d:"Mail, Chats, Social Media, Termine: alles im Griff", hub_k:"Projekte und Ideen", hub_d:"Etwas finden oder vorschlagen", av_m:"Es antwortet eine KI · 5 Sprachen · ohne Anmeldung"}
 };
 const langBtn=document.getElementById('langBtn'), langpop=document.getElementById('langpop');
 function applyLang(lang){
