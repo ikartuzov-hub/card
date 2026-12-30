@@ -9,11 +9,11 @@
 <meta property="og:url" content="https://i.seedwave.pt/">
 <meta property="og:title" content="Игорь Картузов · SeedWave.pt">
 <meta property="og:description" content="Субсидии малому бизнесу, ИИ-секретарь, проекты острова.">
-<meta property="og:image" content="https://i.seedwave.pt/og-card.jpg?v=4">
+<meta property="og:image" content="https://i.seedwave.pt/og-card.jpg?v=5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://i.seedwave.pt/og-card.jpg?v=4">
+<meta name="twitter:image" content="https://i.seedwave.pt/og-card.jpg?v=5">
 
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="app.webmanifest">
@@ -439,7 +439,7 @@ const shareBtn=document.getElementById('shareBtn');
 shareBtn.addEventListener('click',async()=>{
   const lang=root.getAttribute('lang')||'pt';
   const d=LOCALES[lang]||LOCALES.pt;
-  const url='https://i.seedwave.pt/'+(lang==='pt'?'pt/':'');
+  const url='https://i.seedwave.pt/'+(lang==='ru'?'':lang+'/');
   if(navigator.share){
     try{await navigator.share({title:'Igor Kartuzov · SeedWave.pt',text:d.share_text,url:url});}catch(e){}
   }else{
