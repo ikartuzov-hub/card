@@ -129,6 +129,7 @@ h1{
 .poster-text .role{color:rgba(255,255,255,.84);max-width:none;margin:0;font-size:14px}
 
 .role-link{color:inherit;display:inline-block;padding:4px 0;text-decoration:underline;text-decoration-color:rgba(127,224,240,.7);text-underline-offset:4px}
+.poster-text .role2{font-size:14px;margin-top:0}
 .role-link:hover{color:#fff;text-decoration-color:#7fe0f0}
 
 /* ---------- primary action ---------- */
@@ -267,6 +268,7 @@ footer a:hover{color:var(--accent)}
       <p class="eyebrow">SeedWave.pt · AI-first digital studio</p>
       <h1>Igor Kartuzov</h1>
       <p class="role"><a class="role-link" data-futuro href="https://seedwave.pt/futuro/en/?utm_source=card"><span data-i18n="role">Brain longevity. Thought straight to AI, no surgery. We start in Madeira.</span></a></p>
+      <p class="role role2"><a class="role-link" data-cerebro href="https://seedwave.pt/cerebro/en/?utm_source=card"><span data-i18n="brain">Who works on brain health in Madeira</span></a></p>
     </div>
   </section>
   <!-- 30.12.2026 (решение Игоря): вместо «Поговори с моим Аватаром» — три входа по делу, каждый сразу в свой Зал -->
@@ -351,35 +353,35 @@ const root=document.documentElement;
 /* ---------- i18n (Слой 2: локали интерфейса) ---------- */
 const LANGS=["pt","en","ru","es","de"];
 const LOCALES={
-  ru:{role:"Долголетие мозга. Мысль напрямую к ИИ, без операций. Начинаем на Мадейре.",
+  ru:{role:"Долголетие мозга. Мысль напрямую к ИИ, без операций. Начинаем на Мадейре.",brain:"Кто на Мадейре занимается мозгом",
       save:"Сохранить контакт", share:"Переслать", copied:"Ссылка скопирована ✓", qr_label:"Или наведите камеру — карточка откроется сама", share_text:"Игорь Картузов · SeedWave.pt: субсидии малому бизнесу на Мадейре, ИИ-секретарь, проекты острова.", hint:"Добавит карточку со всеми ссылками сразу — iPhone и Android",
       g_contact:"Связаться", g_projects:"Актуальные направления", r_call:"Телефон · только сообщения", r_email:"Почта",
       nam_k:"Чекер субсидий", nam_d:"6 вопросов · 2 минуты",
       pn_k:"Табло субсидий", pn_d:"открыто сейчас · сроки",
       igor_k:"Кто я и как работаю", igor_d:"35 лет веду свои бизнесы",
       dm_d:"инвест-кооператив · жильё", apo_k:"Субсидии малому бизнесу", apo_d:"Что открыто на Мадейре и что подойдёт вам", lis_k:"ИИ-секретарь", lis_d:"Почта, мессенджеры, соцсети, календарь: всё под контролем", hub_k:"Проекты и идеи", hub_d:"Найди или предложи своё", av_m:"Отвечает ИИ · 5 языков · без регистрации"},
-  en:{role:"Brain longevity. Thought straight to AI, no surgery. We start in Madeira.",
+  en:{role:"Brain longevity. Thought straight to AI, no surgery. We start in Madeira.",brain:"Who works on brain health in Madeira",
       save:"Save contact", share:"Forward", copied:"Link copied ✓", qr_label:"Or point your camera — the card opens itself", share_text:"Igor Kartuzov · SeedWave.pt: grants for small business in Madeira, an AI secretary, island projects.", hint:"Adds the full card with every link — iPhone and Android",
       g_contact:"Contact", g_projects:"Current focus", r_call:"Phone · messages only", r_email:"Email",
       nam_k:"Grant checker", nam_d:"6 questions · 2 minutes",
       pn_k:"Grants board", pn_d:"open now · deadlines",
       igor_k:"Who I am and how I work", igor_d:"35 years as an operator",
       dm_d:"investment co-op · housing", apo_k:"Grants for small business", apo_d:"What is open in Madeira and what fits you", lis_k:"AI secretary", lis_d:"Email, chats, socials, calendar: all under control", hub_k:"Projects and ideas", hub_d:"Find or suggest your own", av_m:"Answered by AI · 5 languages · no sign-up"},
-  pt:{role:"Longevidade do cérebro. Pensamento direto à IA, sem cirurgia. Começamos na Madeira.",
+  pt:{role:"Longevidade do cérebro. Pensamento direto à IA, sem cirurgia. Começamos na Madeira.",brain:"Quem trata do cérebro na Madeira",
       save:"Guardar contacto", share:"Enviar", copied:"Ligação copiada ✓", qr_label:"Ou aponte a câmara — o cartão abre-se sozinho", share_text:"Igor Kartuzov · SeedWave.pt: apoios às pequenas empresas na Madeira, secretário de IA, projetos da ilha.", hint:"Adiciona o cartão completo com todos os links — iPhone e Android",
       g_contact:"Contactar", g_projects:"Em foco agora", r_call:"Telefone · só mensagens", r_email:"Email",
       nam_k:"Verificador de apoios", nam_d:"6 perguntas · 2 minutos",
       pn_k:"Painel de Apoios", pn_d:"abertos agora · prazos",
       igor_k:"Quem sou e como trabalho", igor_d:"35 anos de operador",
       dm_d:"cooperativa · habitação", apo_k:"Apoios às pequenas empresas", apo_d:"O que está aberto na Madeira e o que lhe serve", lis_k:"Secretário de IA", lis_d:"E-mail, mensagens, redes, agenda: tudo sob controlo", hub_k:"Projetos e ideias", hub_d:"Encontre ou proponha o seu", av_m:"Responde a IA · 5 idiomas · sem registo"},
-  es:{role:"Longevidad del cerebro. Pensamiento directo a la IA, sin cirugía. Empezamos en Madeira.",
+  es:{role:"Longevidad del cerebro. Pensamiento directo a la IA, sin cirugía. Empezamos en Madeira.",brain:"Quién se ocupa del cerebro en Madeira",
       save:"Guardar contacto", share:"Enviar", copied:"Enlace copiado ✓", qr_label:"O apunta la cámara — la tarjeta se abre sola", share_text:"Igor Kartuzov · SeedWave.pt: ayudas a pequeñas empresas en Madeira, secretario de IA, proyectos de la isla.", hint:"Añade la tarjeta completa con todos los enlaces — iPhone y Android",
       g_contact:"Contacto", g_projects:"En foco ahora", r_call:"Teléfono · solo mensajes", r_email:"Correo",
       nam_k:"Verificador de ayudas", nam_d:"6 preguntas · 2 minutos",
       pn_k:"Panel de ayudas", pn_d:"abiertas ahora · plazos",
       igor_k:"Quién soy y cómo trabajo", igor_d:"35 años como operador",
       dm_d:"cooperativa · vivienda", apo_k:"Ayudas a pequeñas empresas", apo_d:"Qué está abierto en Madeira y qué le encaja", lis_k:"Secretario de IA", lis_d:"Correo, chats, redes, agenda: todo bajo control", hub_k:"Proyectos e ideas", hub_d:"Encuentre o proponga el suyo", av_m:"Responde la IA · 5 idiomas · sin registro"},
-  de:{role:"Langlebigkeit fürs Gehirn. Gedanken direkt zur KI, ohne Operation. Wir beginnen auf Madeira.",
+  de:{role:"Langlebigkeit fürs Gehirn. Gedanken direkt zur KI, ohne Operation. Wir beginnen auf Madeira.",brain:"Wer tut was fürs Gehirn auf Madeira",
       save:"Kontakt speichern", share:"Weiterleiten", copied:"Link kopiert ✓", qr_label:"Oder Kamera draufhalten — die Karte öffnet sich", share_text:"Igor Kartuzov · SeedWave.pt: Förderung für kleine Unternehmen auf Madeira, KI-Sekretär, Projekte der Insel.", hint:"Fügt die ganze Karte mit allen Links hinzu — iPhone und Android",
       g_contact:"Kontakt", g_projects:"Aktueller Fokus", r_call:"Telefon · nur Nachrichten", r_email:"E-Mail",
       nam_k:"Förder-Check", nam_d:"6 Fragen · 2 Minuten",
@@ -396,6 +398,7 @@ function applyLang(lang){
   document.querySelectorAll('.av[data-room]').forEach(a=>{a.href='https://seedwave.pt/avatar/'+lang+'/?room='+a.dataset.room+'&utm_source=card';});
   /* строка «Долголетие мозга…» → Futuro на языке читателя (PT — корень раздела) */
   document.querySelectorAll('[data-futuro]').forEach(a=>{a.href='https://seedwave.pt/futuro/'+(LOCALES[lang]&&lang!=='pt'?lang+'/':'')+'?utm_source=card';});
+  document.querySelectorAll('[data-cerebro]').forEach(a=>{a.href='https://seedwave.pt/cerebro/'+(LOCALES[lang]&&lang!=='pt'?lang+'/':'')+'?utm_source=card';});
   document.querySelectorAll('#langpop button').forEach(b=>b.setAttribute('aria-current', b.dataset.lang===lang?'true':'false'));
   langBtn.textContent=lang.toUpperCase();   /* код текущего языка в кружке */
   root.setAttribute('lang',lang);

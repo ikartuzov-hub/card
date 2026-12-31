@@ -219,6 +219,7 @@ def build(src, l, m):
     s = re.sub(r'(<[^>]*data-i18n="(\w+)"[^>]*>)[^<]*<', text, s)
     s = s.replace("https://seedwave.pt/avatar/pt/?room=", f"https://seedwave.pt/avatar/{l}/?room=")
     s = sub(r'(data-futuro href=")[^"]*', lambda x: x[1] + "https://seedwave.pt/futuro/" + ("" if l == "pt" else l + "/") + "?utm_source=card", s)
+    s = sub(r'(data-cerebro href=")[^"]*', lambda x: x[1] + "https://seedwave.pt/cerebro/" + ("" if l == "pt" else l + "/") + "?utm_source=card", s)
     a = m["aria"]
     for old, new in (("Язык", a[0]), ("Сменить тему", a[1]), ("Выбор языка", a[2])):
         s = sub(f'aria-label="{old}"', lambda _: f'aria-label="{new}"', s)
