@@ -114,6 +114,11 @@
       ],
       "note": "Birdie"
     },
+    "futuro": {
+      "url": "https://seedwave.pt/futuro/",
+      "aliases": [],
+      "note": "Futuro — строка «Долголетие мозга…» на визитке; язык добавляет applyLang"
+    },
     "linkedin": {
       "url": "https://www.linkedin.com/in/igor-kartuzov/",
       "aliases": [],

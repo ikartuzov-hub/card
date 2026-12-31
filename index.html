@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Igor Kartuzov · SeedWave.pt</title>
-<meta name="description" content="Игорь Картузов, SeedWave.pt, Мадейра. Субсидии малому бизнесу, ИИ-секретарь, проекты острова.">
+<meta name="description" content="Игорь Картузов, SeedWave.pt. Субсидии малому бизнесу, ИИ-секретарь, проекты острова. Здоровье мозга, активное долголетие, неинвазивный интерфейс мозг-компьютер. Мадейра.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://i.seedwave.pt/">
 <meta property="og:title" content="Игорь Картузов · SeedWave.pt">
-<meta property="og:description" content="Субсидии малому бизнесу, ИИ-секретарь, проекты острова.">
+<meta property="og:description" content="Субсидии малому бизнесу, ИИ-секретарь, проекты острова. Здоровье мозга, активное долголетие, неинвазивный интерфейс мозг-компьютер. Мадейра.">
 <meta property="og:image" content="https://i.seedwave.pt/og-card.jpg?v=5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -127,6 +127,10 @@ h1{
 .poster-text h1{color:#fff;margin:0 0 8px;font-size:clamp(30px,8vw,38px)}
 .poster-text .role{color:rgba(255,255,255,.84);max-width:none;margin:0;font-size:14px}
 
+.role-link{color:inherit;display:inline-block;padding:4px 0;text-decoration:underline;text-decoration-color:rgba(127,224,240,.7);text-underline-offset:4px}
+.role-link:hover{color:#fff;text-decoration-color:#7fe0f0}
+.role-link svg{width:15px;height:15px;margin-left:6px;vertical-align:-2px;color:#7fe0f0}
+
 /* ---------- primary action ---------- */
 .save{
   display:flex;align-items:center;justify-content:center;gap:10px;
@@ -223,6 +227,7 @@ footer a:hover{color:var(--accent)}
   .avatar,.eyebrow,h1,.role{animation:none}
 }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://i.seedwave.pt/", "inLanguage": "ru", "description": "Субсидии малому бизнесу, ИИ-секретарь, проекты острова. Здоровье мозга, активное долголетие, неинвазивный интерфейс мозг-компьютер. Мадейра.", "mainEntity": {"@type": "Person", "@id": "https://seedwave.pt/#igor", "name": "Igor Kartuzov", "alternateName": "Игорь Картузов", "url": "https://i.seedwave.pt/", "image": "https://i.seedwave.pt/photo.jpg", "email": "mailto:avatar@seedwave.pt", "knowsAbout": ["здоровье мозга", "активное долголетие", "неинвазивный интерфейс мозг-компьютер", "нейротехнологии", "искусственный интеллект", "субсидии малому бизнесу на Мадейре", "brain health", "healthy longevity", "non-invasive brain-computer interface", "neurotechnology"], "sameAs": ["https://www.linkedin.com/in/igor-kartuzov/"], "worksFor": {"@type": "Organization", "@id": "https://seedwave.pt/#organization", "name": "SeedWave", "url": "https://seedwave.pt/"}, "subjectOf": {"@type": "WebPage", "url": "https://seedwave.pt/futuro/ru/"}}}</script>
 <link rel="canonical" href="https://i.seedwave.pt/">
 </head>
 <body>
@@ -254,7 +259,7 @@ footer a:hover{color:var(--accent)}
     <div class="poster-text">
       <p class="eyebrow">SeedWave.pt · AI-first digital studio</p>
       <h1>Igor Kartuzov</h1>
-      <p class="role" data-i18n="role">Долголетие мозга. Мысль напрямую к ИИ, без операций. Начинаем на Мадейре.</p>
+      <p class="role"><a class="role-link" data-futuro href="https://seedwave.pt/futuro/ru/?utm_source=card"><span data-i18n="role">Долголетие мозга. Мысль напрямую к ИИ, без операций. Начинаем на Мадейре.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
     </div>
   </section>
   <!-- 30.12.2026 (решение Игоря): вместо «Поговори с моим Аватаром» — три входа по делу, каждый сразу в свой Зал -->
@@ -382,6 +387,8 @@ function applyLang(lang){
   /* сквозной ?lang= во все ссылки экосистемы (мосты через Hub) */
   document.querySelectorAll('[data-eco]').forEach(a=>{const b=a.dataset.eco; a.href=b+(b.includes('?')?'&':'?')+'lang='+lang;});
   document.querySelectorAll('.av[data-room]').forEach(a=>{a.href='https://seedwave.pt/avatar/'+lang+'/?room='+a.dataset.room+'&utm_source=card';});
+  /* строка «Долголетие мозга…» → Futuro на языке читателя (PT — корень раздела) */
+  document.querySelectorAll('[data-futuro]').forEach(a=>{a.href='https://seedwave.pt/futuro/'+(LOCALES[lang]&&lang!=='pt'?lang+'/':'')+'?utm_source=card';});
   document.querySelectorAll('#langpop button').forEach(b=>b.setAttribute('aria-current', b.dataset.lang===lang?'true':'false'));
   langBtn.textContent=lang.toUpperCase();   /* код текущего языка в кружке */
   root.setAttribute('lang',lang);
