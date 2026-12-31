@@ -15,9 +15,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://i.seedwave.pt/og-card.jpg?v=5">
 
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="manifest" href="app.webmanifest">
-<link rel="apple-touch-icon" href="icon.svg">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/app.webmanifest">
+<link rel="apple-touch-icon" href="/icon.svg">
 <meta name="theme-color" content="#07232b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -228,6 +228,12 @@ footer a:hover{color:var(--accent)}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://i.seedwave.pt/", "inLanguage": "ru", "description": "Субсидии малому бизнесу, ИИ-секретарь, проекты острова. Здоровье мозга, активное долголетие, неинвазивный интерфейс мозг-компьютер. Мадейра.", "mainEntity": {"@type": "Person", "@id": "https://seedwave.pt/#igor", "name": "Igor Kartuzov", "alternateName": "Игорь Картузов", "url": "https://i.seedwave.pt/", "image": "https://i.seedwave.pt/photo.jpg", "email": "mailto:avatar@seedwave.pt", "knowsAbout": ["здоровье мозга", "активное долголетие", "неинвазивный интерфейс мозг-компьютер", "нейротехнологии", "искусственный интеллект", "субсидии малому бизнесу на Мадейре", "brain health", "healthy longevity", "non-invasive brain-computer interface", "neurotechnology"], "sameAs": ["https://www.linkedin.com/in/igor-kartuzov/"], "worksFor": {"@type": "Organization", "@id": "https://seedwave.pt/#organization", "name": "SeedWave", "url": "https://seedwave.pt/"}, "subjectOf": {"@type": "WebPage", "url": "https://seedwave.pt/futuro/ru/"}}}</script>
 <link rel="canonical" href="https://i.seedwave.pt/">
+<link rel="alternate" hreflang="ru" href="https://i.seedwave.pt/">
+<link rel="alternate" hreflang="pt-PT" href="https://i.seedwave.pt/pt/">
+<link rel="alternate" hreflang="en" href="https://i.seedwave.pt/en/">
+<link rel="alternate" hreflang="es" href="https://i.seedwave.pt/es/">
+<link rel="alternate" hreflang="de" href="https://i.seedwave.pt/de/">
+<link rel="alternate" hreflang="x-default" href="https://i.seedwave.pt/">
 </head>
 <body>
 
@@ -253,7 +259,7 @@ footer a:hover{color:var(--accent)}
 <main class="card">
 
   <section class="hero-poster">
-    <img class="poster-img" src="photo-hero.jpg" alt="Igor Kartuzov">
+    <img class="poster-img" src="/photo-hero.jpg" alt="Igor Kartuzov">
     <div class="poster-grad"></div>
     <div class="poster-text">
       <p class="eyebrow">SeedWave.pt · AI-first digital studio</p>
@@ -394,7 +400,7 @@ function applyLang(lang){
   try{localStorage.setItem('sw-card-lang',lang)}catch(e){}
 }
 (function(){
-  let L=new URLSearchParams(location.search).get('lang');
+  let L=window.PAGE_LANG||new URLSearchParams(location.search).get('lang');  /* у /pt/ /en/ /es/ /de/ язык задаёт адрес */
   if(!L){try{L=localStorage.getItem('sw-card-lang')}catch(e){}}
   if(!L){const b=(navigator.language||'pt').slice(0,2).toLowerCase(); if(LANGS.includes(b))L=b;}
   if(!LANGS.includes(L))L='pt';
@@ -407,7 +413,7 @@ langBtn.addEventListener('click',e=>{
   const open=langpop.classList.toggle('open');
   langBtn.setAttribute('aria-expanded',open?'true':'false');
 });
-langpop.querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>{applyLang(btn.dataset.lang);closePop();}));
+langpop.querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>{const l=btn.dataset.lang;applyLang(l);closePop();try{history.replaceState(null,'','/'+(l==='ru'?'':l+'/'))}catch(e){}}));
 document.addEventListener('click',e=>{if(!langpop.contains(e.target)&&e.target!==langBtn)closePop();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePop();});
 
